@@ -1,0 +1,26 @@
+<svg width="98" height="99" viewBox="0 0 98 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle  cx="49" cy="9.84375" r="9" transform="rotate(-180 49 9.84375)" fill="#616063">
+   <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="77.2842" cy="21.5611" r="9" transform="rotate(-135 77.2842 21.5611)" fill="#616063">
+    <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.125s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="89" cy="49.8438" r="9" transform="rotate(90 89 49.8438)" fill="#616063">
+   <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.25s" repeatCount="indefinite"/>
+  </circle>
+  <circle  cx="77.2843" cy="78.1289" r="9" transform="rotate(135 77.2843 78.1289)" fill="#616063">
+    <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.375s" repeatCount="indefinite"/>
+  </circle>
+  <circle  cx="49" cy="89.8438" r="9" transform="rotate(-180 49 89.8438)" fill="#616063">
+  <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="20.7158" cy="78.1275" r="9" transform="rotate(-135 20.7158 78.1275)" fill="#616063">
+   <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.625s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="9" cy="49.8438" r="9" transform="rotate(90 9 49.8438)" fill="#616063">
+    <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.75s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="20.7154" cy="21.5586" r="9" transform="rotate(135 20.7154 21.5586)" fill="#616063">
+    <animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="1s" begin="0.875s" repeatCount="indefinite"/>
+  </circle>
+</svg>

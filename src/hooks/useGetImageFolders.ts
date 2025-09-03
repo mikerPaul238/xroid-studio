@@ -1,0 +1,23 @@
+import { useEffect } from 'react';
+import { imageFoldersAtom } from '@src/store/atom/folders.atom';
+import { getListFolder } from '@src/common/folders';
+import { selectedImageFolderAtom } from '@src/store/atom/selectedFolder.atom';
+import { useAtom, useSetAtom } from 'jotai';
+
+export default function useGetImageFolders() {
+    const [selectedImageFolder, setSelectedImageFolder] = useAtom(selectedImageFolderAtom);
+    const setImageFolders = useSetAtom(imageFoldersAtom);
+    const getImageFolders = async () => {
+        try {
+            const imageFolderList = await getListFolder('image');
+            // const imageFolderList = folderList.filter(l => l.isImage) || []
+            setImageFolders(imageFolderList);
+            if (imageFolderList?.length && !selectedImageFolder.id) return setSelectedImageFolder(imageFolderList[0]);
+        } catch (e) {
+            console.log(e);
+        }
+    };
+    useEffect(() => {
+        getImageFolders().then();
+    }, []);
+}

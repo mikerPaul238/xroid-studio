@@ -1,0 +1,11 @@
+export const STUDIO_PAGE_SIZE_DEFAULT = 10;
+
+export const AI_VERSION_PAGE_SIZE_DEFAULT = 20;
+
+export const INQUIRY_PAGE_SIZE_DEFAULT = 10;
+
+export const PACKAGE_PAGE_SIZE_DEFAULT = 20;
+
+export const PLAN_PAGE_SIZE_DEFAULT = 20;
+
+export const CATEGORY_PAGE_SIZE_DEFAULT = 20;
